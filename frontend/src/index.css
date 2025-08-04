@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "./assets/mingcute_icons/MingCute.css";
+
+[class^="mgc_"]::before,
+[class*=" mgc_"]::before {
+    color: inherit !important;
+}
+
+:root {
+    --main-color: #197593;
+    --secondary-color: #931919;
+}
+
+@theme {
+    --animate-wiggle: wiggle 0.3s ease-in-out infinite;
+    @keyframes wiggle {
+        0%,
+        100% {
+            transform: rotate(-3deg);
+        }
+        50% {
+            transform: rotate(3deg);
+        }
+    }
+}
